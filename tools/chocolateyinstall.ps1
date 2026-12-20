@@ -12,7 +12,7 @@ $packageArgs = @{
   packageName    = $packageName
   unzipLocation  = $toolsDir
   url64bit       = $url64
-  checksum64     = '46482C73AD38C40263A14532EDE8E0C79D9B34015DB9B4C9D80A10D5577E030A'  # This should be updated by the update script
+  checksum64     = '27C459B7507A9D1C9177130113DDFC030DD2002A6377492A619EB0D8719BED02'  # This should be updated by the update script
   checksumType64 = 'sha256'
 }
 
